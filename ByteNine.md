@@ -9,7 +9,7 @@ Somos un grupo de estudiantes comprometidos de la **Técnicatura en Programació
 | Agustín | [@AgusSantarena](https://github.com/AgusSantarena) | Commits: X, PRs: Y | Python, Java, JavaScript |
 | Gabriel | [@GabrielSantarena](https://github.com/GabrielSantarena) | Commits: X, PRs: Y | JavaScript, HTML |
 | Santiago | [@santy171004](https://github.com/santy171004) | Commits: X, PRs: Y | Python, Java |
-| Gustavo | [@GustavoRodriguez79](https://github.com/GustavoRodriguez79) | Commits: X, PRs: Y | Python, Java, JavaScript |
+| Gustavo | [@GustavoRodriguez79](https://github.com/GustavoRodriguez79) | Commits: 10, PRs: 02 | Python, Java, JavaScript |
 | Damián | [@Clarionda](https://github.com/Clarionda) | Commits: X, PRs: Y | Python, Java |
 | Nahuel | [@nawe2](https://github.com/nawe2) | Commits: X, PRs: Y | JavaScript, HTML |
 | Valeria | [@Vale10Lar](https://github.com/Vale10Lar) | Commits: X, PRs: Y | Python, Java |
@@ -19,15 +19,15 @@ Somos un grupo de estudiantes comprometidos de la **Técnicatura en Programació
 ## 📈 Progreso colectivo
 
 ### Estadísticas del equipo (2025)
-- **Total de commits:** 120
-- **Total de PRs mergeados:** 15
-- **Issues resueltos:** 8
+- **Total de commits:** 10
+- **Total de PRs mergeados:** 02
+- **Issues resueltos:** 0
 - **Repositorios contribuidos:** 3
 
 ### Lenguajes más usados por el equipo:
-- Python (40%)
+- Python (30%)
 - JavaScript (30%)
-- Java (20%)
+- Java (30%)
 - HTML/CSS (10%)
 
 ---
@@ -54,4 +54,4 @@ Somos un grupo de estudiantes comprometidos de la **Técnicatura en Programació
 ## 📊 Dashboard de contribuciones
 ![GitHub Contributions](https://contrib.rocks/image?repo=HotCode2025/ByteNine-Segundo-Semestre)
 
-*Última actualización: [fecha]*
+*Última actualización: [13/09/2025]*
