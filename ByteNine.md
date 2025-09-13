@@ -17,3 +17,10 @@ Somos un grupo de estudiantes comprometidos de la **Técnicatura en Programació
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" alt="Java">
   </a>  
   Revisa nuestras implementaciones y ejercicios completados en Java. 
+
+
+
+## 📊 Dashboard de contribuciones
+![GitHub Contributions](https://contrib.rocks/image?repo=HotCode2025/ByteNine-Segundo-Semestre)
+
+*Última actualización: [fecha]*
