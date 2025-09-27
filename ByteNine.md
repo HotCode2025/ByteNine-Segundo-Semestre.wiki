@@ -6,7 +6,7 @@ Somos un grupo de estudiantes comprometidos de la **Técnicatura en Programació
 
 | Nombre | GitHub | Contribuciones | Lenguajes |
 |--------|--------|----------------|-----------|
-| Agustín | [@AgusSantarena](https://github.com/AgusSantarena) | Commits: X, PRs: Y | Python, Java, JavaScript |
+| Agustín | [@AgusSantarena](https://github.com/AgusSantarena) | Commits: 01, PRs: Y | Python, Java, JavaScript |
 | Gabriel | [@GabrielSantarena](https://github.com/GabrielSantarena) | Commits: X, PRs: Y | JavaScript, HTML |
 | Santiago | [@santy171004](https://github.com/santy171004) | Commits: X, PRs: Y | Python, Java |
 | Gustavo | [@GustavoRodriguez79](https://github.com/GustavoRodriguez79) | Commits: 10, PRs: 02 | Python, Java, JavaScript |
